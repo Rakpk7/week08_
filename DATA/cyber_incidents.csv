@@ -1,0 +1,5 @@
+date,incident_type,severity,status,description,reported_by
+2024-01-10,Phishing,High,Open,User received suspicious email,raheem
+2024-01-12,Malware,Critical,Investigating,Malware detected on workstation,admin
+2024-01-18,DDoS,Medium,R
+esolved,Short network disruption detected,it-team

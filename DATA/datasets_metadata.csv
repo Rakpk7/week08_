@@ -1,0 +1,4 @@
+dataset_name,category,source,last_updated,record_count,file_size_mb
+Threat Logs,Security,Firewall,2024-02-01,5400,12.5
+Network Traffic,Networking,Router,2024-01-28,12000,8.2
+Email Archive,Compliance,Exchange Server,2024-02-10,3000,5.1

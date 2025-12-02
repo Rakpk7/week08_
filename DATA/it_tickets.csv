@@ -1,0 +1,4 @@
+ticket_id,priority,status,category,subject,description,created_date,resolved_date,assigned_to
+TCK-001,High,Open,Software,Application Crash,App crashes when starting,2024-01-05,,technician1
+TCK-002,Medium,In Progress,Hardware,Keyboard Issue,Some keys not working,2024-01-07,,technician2
+TCK-003,Low,Resolved,Network,Slow Internet,User reported slow network,2024-01-02,2024-01-08,tech-support
